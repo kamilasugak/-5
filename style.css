@@ -1,0 +1,25 @@
+/* основні стилі (витяг з наданого) */
+body { margin:0; font-family: Arial, sans-serif; }
+#block1 { background: linear-gradient(135deg, #0A0A0A, #D4AF37); color: #AA8F32; padding: 1em; }
+#block7 { background: linear-gradient(135deg, #0A0A0A, #D4AF37); color: #0A0A0A; padding: 1em; text-align: right; }
+
+.middle-row { display:flex; justify-content:space-between; gap:10px; padding:10px; flex-wrap:wrap; }
+.block2 { flex:1.5; background: linear-gradient(135deg, #FAFAD2, #0A0A0A ); min-width:180px; padding:10px; box-sizing:border-box; }
+.left-column { flex:2.5; display:flex; flex-direction:column; gap:10px; min-width:200px; }
+.right-column { flex:1.5; display:flex; flex-direction:column; gap:10px; min-width:180px; }
+
+.block3 { background:black; color:#FAFAD2; padding:10px; }
+.block5 { background: linear-gradient(135deg, #F8F4E3, #D4AF37); padding:10px; min-height:260px; }
+.block4, .block6 { background: linear-gradient(135deg, #FAFAD2, #0A0A0A ); padding:10px; color:#FFF8E7; }
+
+.makeup-img { width:55%; max-width:150px; min-width:120px; border-radius:10px; }
+
+.align-controls { margin-top:10px; font-size:14px; color:#111; }
+
+.select-trigger { margin-top:8px; display:inline-block; padding:6px 8px; background:#eee; border-radius:4px; cursor:pointer; font-size:14px; }
+
+/* responsive */
+@media (max-width:800px) {
+  .middle-row { flex-direction:column; }
+  .makeup-img { width:45%; }
+}

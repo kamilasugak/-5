@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Краса врятує світ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="block" id="block1">
+    <h1>Будь красивим щодня!</h1>
+    <!-- select-trigger for block1 -->
+    <div class="select-trigger" data-block="block1">Натисни щоб додати список</div>
+  </div>
+
+  <div class="middle-row">
+
+    <div class="block2" id="block2">
+      <h2 class="menu-title">Меню</h2>
+      <ul class="menu-list">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="dior.html">Dior</a></li>
+        <li><a href="chanel.html">Chanel</a></li>
+        <li><a href="hillary.html">Hillary</a></li>
+        <li><a href="givenchy.html">Givenchy</a></li>
+      </ul>
+
+      <div class="align-controls">
+        <label><input type="radio" name="align-block2" value="right"> Вирівняти праворуч при mouseout</label>
+      </div>
+    </div>
+
+    <div class="left-column">
+
+      <div class="block3" id="block3">
+        <p>
+          Світ косметики — це чарівна всесвітня сцена, де поєднуються наука і краса...
+        </p>
+      </div>
+
+      <div class="block5" id="block5">
+        <div class="makeup-container">
+          <div class="makeup-left">
+            <a href="https://www.byrdie.com/best-face-serums-4588133" target="_blank">
+              Дізнатися інформацію можна, натиснувши на картинку!
+            </a>
+          </div>
+
+          <div class="makeup-center">
+            <img src="make.jpg" alt="Косметика" class="makeup-img">
+          </div>
+
+          <div class="makeup-right">
+            <p>Люди найперше звертають увагу на обличчя – воно відображає стиль.</p>
+          </div>
+        </div>
+
+        <hr>
+
+        <!-- Parallelogram area form -->
+        <div id="area-form">
+          <h3>Обчислити площу паралелограма</h3>
+          <label>Основа: <input id="parBase" type="number" min="0" step="any"></label>
+          <label>Висота: <input id="parHeight" type="number" min="0" step="any"></label>
+          <button id="areaBtn">Обчислити</button>
+          <div id="areaResult" aria-live="polite"></div>
+        </div>
+
+        <hr>
+
+        <!-- Max digit form -->
+        <div id="maxdigit-form">
+          <h3>Знайти максимальну цифру в натуральному числі</h3>
+          <label>Число: <input id="maxDigitInput" type="text" inputmode="numeric" pattern="\d*"></label>
+          <button id="maxDigitBtn">Знайти</button>
+        </div>
+
+        <hr>
+
+        <!-- Align controls for block5 -->
+        <div class="align-controls">
+          <label><input type="radio" name="align-block5" value="right"> Вирівняти праворуч при mouseout</label>
+        </div>
+
+        <!-- select-trigger for block5 -->
+        <div class="select-trigger" data-block="block5">Натисни щоб додати список у блок 5</div>
+
+      </div>
+    </div>
+
+    <div class="right-column">
+
+      <div class="block4" id="block4">
+        <p class="block4-text">Простота — це наше все</p>
+        <img src="face.jpg" alt="Лице" class="block4-img">
+        <div class="align-controls">
+          <label><input type="radio" name="align-block4" value="right"> Вирівняти праворуч при mouseout</label>
+        </div>
+      </div>
+
+      <div class="block6" id="block6">
+        <p class="intro-text">Основні принципи догляду за собою:</p>
+        <ol class="care-list">
+          <li>Регулярний догляд за шкірою обличчя та рук.</li>
+          <li>Використання косметики, що підходить саме твоєму типу шкіри.</li>
+          <li>Натуральні засоби для волосся і шкіри – твої найкращі друзі.</li>
+        </ol>
+
+        <!-- select-trigger for block6 -->
+        <div class="select-trigger" data-block="block6">Натисни щоб додати список у блок 6</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="block" id="block7">
+    <h2>Краса в простоті</h2>
+    <div class="select-trigger" data-block="block7">Натисни щоб додати список у блок 7</div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
